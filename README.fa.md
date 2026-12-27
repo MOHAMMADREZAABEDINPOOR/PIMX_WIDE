@@ -1,107 +1,83 @@
-<div align="center">
+<div dir="rtl">
 
-<a href="https://pimxwide.pages.dev/"><img src="assets/readme/hero.gif" width="1200" alt="PIMX WIDE: original animated 3D illustration" /></a>
+<!-- PIMX README · PIMX_WIDE · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxwide.pages.dev"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX WIDE: جعبه‌ابزار رمزنگاری و گاوصندوقی که روی دستگاه خودت می‌مونه."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxwide.pages.dev"><img src="assets/pimx-readme/btn-live.fa.svg" height="52" alt="نسخه‌ی آنلاین"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-[English](README.md) · [فارسی](README.fa.md) · [Live website ↗](https://pimxwide.pages.dev/)
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="داخل گاوصندوق چی هست"/></p>
 
-[![Live GitHub statistics](https://raw.githubusercontent.com/MOHAMMADREZAABEDINPOOR/MOHAMMADREZAABEDINPOOR/main/assets/readme/live-PIMX_WIDE.svg)](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="قبل از رفتن، قفلش کن"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-features.fa.svg" width="100%" alt="جعبه‌ابزار"/></p>
 
-# PIMX WIDE
+<p align="center"><img src="assets/pimx-readme/04-envelope.fa.svg" width="100%" alt="داخل یک بسته‌ی v2"/></p>
 
-پیام، فایل و پوشه را روی دستگاه خودت با AES-256-GCM رمزگذاری کن. بسته‌های رمزگذاری‌شده را در صندوق دارای گذرواژه مرتب کن، رمز یا عبارت عبور بساز و پشتیبان رمزگذاری‌شده نگه دار؛ ابزارهای محلی پس از ذخیرهٔ برنامه آفلاین کار می‌کنند.
+<p align="center"><img src="assets/pimx-readme/05-spotlight.fa.svg" width="100%" alt="لینکی که بعد از خوندن می‌سوزه"/></p>
 
-## امکانات
+<p align="center"><img src="assets/pimx-readme/06-spotlight.fa.svg" width="100%" alt="گاوصندوقی که برچسب‌هاش هم مخفیه"/></p>
 
-- بسته‌های AES-256-GCM برای متن، فایل و پوشه و پشتیبانی از بسته‌های قدیمی
-- صندوق محلی رمزگذاری‌شده با برچسب، علاقه‌مندی، پشتیبان و قفل خودکار
-- رمز و عبارت عبور با تصادفی‌بودن رمزنگاری، هشت زبان و ابزارهای محلی آفلاین
+<p align="center"><img src="assets/pimx-readme/07-spotlight.fa.svg" width="100%" alt="یک میان‌بر برای ناپدید شدن"/></p>
 
-لینک اشتراک اختیاری فقط بستهٔ رمزگذاری‌شده را آپلود می‌کند و به Pages Functions و دیتابیس D1 نیاز دارد. انتشار فعلی اتصال D1 ندارد و لینک سروری در آن فعال نیست. گذرواژه روی دستگاه می‌ماند؛ آمار بازدید اختیاری و پیش‌فرض خاموش است.
+<p align="center"><img src="assets/pimx-readme/08-privacy.fa.svg" width="100%" alt="چی می‌مونه، چی می‌ره"/></p>
 
-## امکانات
+<p align="center"><img src="assets/pimx-readme/09-numbers.fa.svg" width="100%" alt="محدودیت‌های مکتوب"/></p>
 
-- رمزنگاری متن، فایل و پوشه با AES-256-GCM. نسخه ۲ برای ساخت کلید از PBKDF2-SHA256 با ۶۰۰٬۰۰۰ دور استفاده می‌کند و بسته‌های قدیمی هم قابل بازکردن هستند.
-- گاوصندوق محلی رمز‌شده با عنوان، برچسب، علاقه‌مندی و پشتیبان رمز‌شده. رمز گاوصندوق از رمز هر بسته جداست.
-- ساخت رمز تصادفی و عبارت عبور با مولد تصادفی رمزنگاری مرورگر. عبارت‌های عبور از فهرست واژه‌های EFF ساخته می‌شوند؛ توضیحات در [THIRD_PARTY.md](THIRD_PARTY.md) آمده است.
-- بسته قابل‌انتقال، QR و لینک اشتراک اختیاری. محدودیت لینک فقط تحویل از سرور را متوقف می‌کند و نسخه دانلودشده گیرنده را حذف نمی‌کند.
-- قفل سریع، قفل خودکار پس از بی‌کاری، کار با صفحه‌کلید و رعایت تنظیمات کاهش حرکت.
+<p align="center"><img src="assets/pimx-readme/10-flow.fa.svg" width="100%" alt="اول محلی، سرور اختیاری"/></p>
 
-## شروع کار
+<p align="center"><img src="assets/pimx-readme/11-features.fa.svg" width="100%" alt="آزمون‌ها چه چیزی رو ثابت می‌کنن"/></p>
 
-Node.js نسخه 22.12 یا بالاتر لازم است.
+<p align="center"><img src="assets/pimx-readme/12-stack.fa.svg" width="100%" alt="ساخته‌شده با"/></p>
 
-```bash
+<a id="getting-started"></a>
+
+<p align="center"><img src="assets/pimx-readme/13-quick.fa.svg" width="100%" alt="نسخه‌ی خودت رو اجرا کن"/></p>
+
+<div dir="ltr">
+
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE.git
 cd PIMX_WIDE
 npm ci
 npm run dev
-```
 
-سرور Vite ابزارهای محلی رمزنگاری، گاوصندوق و رمزساز را اجرا می‌کند. برای آزمایش لینک اشتراک و آمار مدیریت، سرور Cloudflare Pages را اجرا کنید:
-
-```bash
+# optional: share links and admin analytics
 npm run db:local
 npm run dev:full
 ```
 
-نشانی `http://localhost:8788` را باز کنید. راهنمای رمز مدیریت، اتصال دیتابیس و استقرار در Cloudflare در [SETUP.md](SETUP.md) آمده است.
+</div>
 
-## تنظیمات و استقرار
+<p align="center"><img src="assets/pimx-readme/14-config.fa.svg" width="100%" alt="رازهای سرور، فقط با اسم"/></p>
 
-بک‌اند از اتصال D1 با نام `PIMX_DB` در [wrangler.toml](wrangler.toml) استفاده می‌کند. ورود مدیر به `ADMIN_PASSWORD_HASH` و `SESSION_SECRET` نیاز دارد. آن‌ها را با `npm run admin:secret` بسازید و رمز را در آرگومان دستور ننویسید. خروجی را برای اجرای محلی در فایل نادیده‌گرفته‌شده `.dev.vars` و برای استقرار در بخش secrets رمز‌شده Cloudflare Pages نگه دارید.
+<p align="center"><img src="assets/pimx-readme/15-limits.fa.svg" width="100%" alt="قبل از اعتماد بخون"/></p>
 
-با `npm run build` خروجی را بسازید و پوشه `dist` را همراه `functions/` و دیتابیس D1 تنظیم‌شده منتشر کنید. میزبانی استاتیک برای ابزارهای محلی کافی است؛ لینک اشتراک و آمار مدیریت به Pages Functions نیاز دارند. نسخه منتشرشده باید روی HTTPS اجرا شود.
+<p align="center"><img src="assets/pimx-readme/16-faq.fa.svg" width="100%" alt="قبل از اینکه چیزی رو قفل کنی"/></p>
 
-## دستورها و بررسی‌ها
+<p align="center"><img src="assets/pimx-readme/17-timeline.fa.svg" width="100%" alt="گاوصندوق چطور ساخته شد"/></p>
 
-| دستور | کاربرد |
-|---|---|
-| `npm run dev` | اجرای سرور توسعه فرانت‌اند |
-| `npm run build` | بررسی TypeScript و ساخت نسخه انتشار با پشتیبانی آفلاین |
-| `npm run preview` | پیش‌نمایش فرانت‌اند نسخه انتشار |
-| `npm run typecheck` | بررسی TypeScript |
-| `npm test` | آزمون رمزنگاری، رمزساز و نشست مدیریت |
-| `npm run test:e2e` | آزمون مرورگر با سرور Pages و دیتابیس محلی موقت |
+<p align="center"><img src="assets/pimx-readme/18-activity.fa.svg" width="100%" alt="دفتر کامیت‌ها"/></p>
 
-برای آزمون مرورگر، Chromium را با `npx playwright install chromium` نصب کنید.
+<p align="center"><img src="assets/pimx-readme/19-related.fa.svg" width="100%" alt="کنارش خوب کار می‌کنه"/></p>
 
-## ساختار پروژه
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX VEIL"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX NODE"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MORPH"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX MORPH"/></a>
+</p>
 
-| مسیر | محتوا |
-|---|---|
-| [pages/](pages/) | صفحات برنامه |
-| [components/](components/) | کنترل‌ها، نمایش‌های بصری و استایل‌های مشترک |
-| [contexts/](contexts/) | تنظیمات و وضعیت نشست گاوصندوق |
-| [services/](services/) | رمزنگاری، دانلود و ذخیره‌سازی محلی گاوصندوق |
-| [functions/](functions/) | مسیرهای API در Cloudflare |
-| [migrations/](migrations/) | ساختار دیتابیس D1 |
-| [tests/](tests/) | آزمون‌های واحد و مرورگر |
-| [public/](public/) | آیکن‌ها، تصویرها و مانیفست برنامه |
-| [assets/](assets/) | تصویرهای مستندات |
+<p align="center"><img src="assets/pimx-readme/20-credits.fa.svg" width="100%" alt="اعتبارها"/></p>
 
-## محدودیت‌ها و نگهداری داده
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-رمز عبور را جدا از بسته نگه دارید و پیش از حذف فایل اصلی، بازکردن بسته را امتحان کنید. بازیابی رمز وجود ندارد. پاک‌کردن داده‌های مرورگر ممکن است گاوصندوق و تنظیمات را حذف کند؛ یک پشتیبان رمز‌شده در جای دیگری نگه دارید.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-استودیو حداکثر ۱۰۰ فایل و ۴۸ مگابایت ورودی در دسکتاپ یا ۲۴ مگابایت در موبایل می‌پذیرد. محدودیت بسته رمز‌شده برای لینک اشتراک ۵۰۰ کیلوبایت است. قفل سریع وضعیت نشست برنامه را پاک می‌کند و گاوصندوق را می‌بندد، اما پاک‌سازی قطعی حافظه مرورگر یا کلیپ‌بورد را تضمین نمی‌کند. فایل‌های دانلودشده روی دستگاه باقی می‌مانند.
-
-این پروژه ممیزی امنیتی مستقل نشده است. جزئیات قالب رمزنگاری و محدودیت‌های ذخیره‌سازی را در [SETUP.md](SETUP.md) بخوانید.
-
-## رفع اشکال
-
-- وابستگی‌ها نصب نیستند: `npm ci` را اجرا کنید.
-- لینک اشتراک یا درخواست مدیر انجام نمی‌شود: سرور Pages Functions، اتصال D1 و secrets مدیر را بررسی کنید.
-- ابزارهای آفلاین در دسترس نیستند: ابتدا نسخه انتشار را کامل و آنلاین باز کنید. نسخه توسعه service worker ثبت نمی‌کند.
-- فایل‌های قدیمی نمایش داده می‌شوند: پروژه را دوباره بسازید و کش مرورگر را تازه کنید.
-
-## مشارکت
-
-تغییر را در یک شاخه جدا انجام دهید، رفتار مربوط را بررسی کنید و توضیح دهید چه چیزی تغییر کرده است. داده‌های شخصی، خروجی بیلد و دیتابیس محلی را وارد کامیت نکنید.
-
-## مجوز
-
-فایل مجوزی برای کل ریپو وجود ندارد. برای شرایط استفاده مجدد با صاحب ریپو تماس بگیرید.
-
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE) · [PIMX](https://github.com/MOHAMMADREZAABEDINPOOR) · [Portfolio](https://pimx.pages.dev/)
+</div>

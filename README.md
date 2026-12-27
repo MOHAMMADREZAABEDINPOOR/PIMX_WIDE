@@ -1,107 +1,75 @@
-<div align="center">
+<!-- PIMX README · PIMX_WIDE · generated, ink-night theme -->
+<p align="center">
+  <a href="https://pimxwide.pages.dev"><img src="assets/pimx-readme/hero.svg" width="100%" alt="PIMX WIDE: An encryption toolbox and a vault that stays on your device."/></a>
+</p>
+<p align="center">
+  <a href="https://pimxwide.pages.dev"><img src="assets/pimx-readme/btn-live.svg" height="52" alt="OPEN LIVE"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-<a href="https://pimxwide.pages.dev/"><img src="assets/readme/hero.gif" width="1200" alt="PIMX WIDE: original animated 3D illustration" /></a>
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="what&#x27;s in the vault"/></p>
 
-[English](README.md) · [فارسی](README.fa.md) · [Live website ↗](https://pimxwide.pages.dev/)
+<p align="center"><img src="assets/pimx-readme/02-story.svg" width="100%" alt="lock it before it leaves"/></p>
 
-[![Live GitHub statistics](https://raw.githubusercontent.com/MOHAMMADREZAABEDINPOOR/MOHAMMADREZAABEDINPOOR/main/assets/readme/live-PIMX_WIDE.svg)](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE)
+<p align="center"><img src="assets/pimx-readme/03-features.svg" width="100%" alt="the toolbox"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/04-envelope.svg" width="100%" alt="inside a v2 package"/></p>
 
-# PIMX WIDE
+<p align="center"><img src="assets/pimx-readme/05-spotlight.svg" width="100%" alt="a link that burns after reading"/></p>
 
-Encrypt messages, files and folders locally with AES-256-GCM. Organize encrypted packages in a password-protected vault, create passwords or passphrases, and keep encrypted backups; local tools work offline after caching.
+<p align="center"><img src="assets/pimx-readme/06-spotlight.svg" width="100%" alt="a vault that hides its own labels"/></p>
 
-## What you can do
+<p align="center"><img src="assets/pimx-readme/07-spotlight.svg" width="100%" alt="one shortcut to disappear"/></p>
 
-- AES-256-GCM packages for text, files and folders; legacy package support
-- Encrypted local vault with tags, favorites, backups and automatic locking
-- Cryptographic passwords/passphrases, eight languages and offline local tools
+<p align="center"><img src="assets/pimx-readme/08-privacy.svg" width="100%" alt="what stays, what leaves"/></p>
 
-Optional share links upload only the encrypted package and require Pages Functions with a D1 database. The current deployment has no D1 binding, so server links are unavailable. Passwords stay on the device; visit analytics are optional and disabled by default.
+<p align="center"><img src="assets/pimx-readme/09-numbers.svg" width="100%" alt="hard limits, in writing"/></p>
 
-## Encryption and vault
+<p align="center"><img src="assets/pimx-readme/10-flow.svg" width="100%" alt="local first, server optional"/></p>
 
-- Text, file and folder encryption with AES-256-GCM. Version 2 derives keys using PBKDF2-SHA256 with 600,000 iterations; legacy packages remain readable.
-- A local encrypted vault with titles, tags, favorites and encrypted backups. The vault password is separate from each package’s password.
-- Random passwords and passphrases using browser cryptographic randomness. Passphrases use the EFF Long Wordlist; see [THIRD_PARTY.md](THIRD_PARTY.md).
-- Portable packages, QR codes and optional share links. Link limits stop server delivery; they cannot remove copies already downloaded.
-- Quick lock, automatic locking after inactivity, keyboard navigation and support for reduced motion.
+<p align="center"><img src="assets/pimx-readme/11-features.svg" width="100%" alt="what the tests prove"/></p>
 
-## Getting started
+<p align="center"><img src="assets/pimx-readme/12-stack.svg" width="100%" alt="built from"/></p>
 
-Use Node.js 22.12 or later.
+<a id="getting-started"></a>
 
-```bash
+<p align="center"><img src="assets/pimx-readme/13-quick.svg" width="100%" alt="run your own copy"/></p>
+
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE.git
 cd PIMX_WIDE
 npm ci
 npm run dev
-```
 
-The Vite server provides local encryption, the vault and password generation. To test share links and administrator analytics, run the Cloudflare Pages server:
-
-```bash
+# optional: share links and admin analytics
 npm run db:local
 npm run dev:full
 ```
 
-Open `http://localhost:8788`. See [SETUP.md](SETUP.md) for administrator credentials, database bindings and Cloudflare deployment.
+<p align="center"><img src="assets/pimx-readme/14-config.svg" width="100%" alt="server secrets, by name"/></p>
 
-## Configuration and deployment
+<p align="center"><img src="assets/pimx-readme/15-limits.svg" width="100%" alt="read before you trust it"/></p>
 
-The backend uses the `PIMX_DB` D1 binding in [wrangler.toml](wrangler.toml). Administrator access requires `ADMIN_PASSWORD_HASH` and `SESSION_SECRET`. Generate them with `npm run admin:secret`, keeping the password out of command arguments. Store the output in an ignored `.dev.vars` file locally, or encrypted secrets in Cloudflare Pages.
+<p align="center"><img src="assets/pimx-readme/16-faq.svg" width="100%" alt="before you lock anything"/></p>
 
-Run `npm run build` and deploy `dist` with `functions/` and the configured D1 database. A static frontend alone supports device-local tools; share links and administrator analytics need Pages Functions. Production requires HTTPS.
+<p align="center"><img src="assets/pimx-readme/17-timeline.svg" width="100%" alt="how the vault was built"/></p>
 
-## Commands and checks
+<p align="center"><img src="assets/pimx-readme/18-activity.svg" width="100%" alt="the commit ledger"/></p>
 
-| Command | Purpose |
-|---|---|
-| `npm run dev` | Start the frontend development server |
-| `npm run build` | Check TypeScript and build the production app with its offline shell |
-| `npm run preview` | Preview the production frontend |
-| `npm run typecheck` | Check TypeScript |
-| `npm test` | Test encryption, passwords and administrator sessions |
-| `npm run test:e2e` | Run browser tests with a disposable local Pages server and database |
+<p align="center"><img src="assets/pimx-readme/19-related.svg" width="100%" alt="pairs well with"/></p>
 
-Browser tests require Playwright Chromium: `npx playwright install chromium`.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX VEIL"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="PIMX NODE"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MORPH"><img src="assets/pimx-readme/btn-rel2.svg" height="46" alt="PIMX MORPH"/></a>
+</p>
 
-## Project structure
+<p align="center"><img src="assets/pimx-readme/20-credits.svg" width="100%" alt="credits"/></p>
 
-| Path | Contents |
-|---|---|
-| [pages/](pages/) | Application pages |
-| [components/](components/) | Shared controls, visualizations and styles |
-| [contexts/](contexts/) | Preferences and vault session state |
-| [services/](services/) | Encryption, downloads and local vault storage |
-| [functions/](functions/) | Cloudflare API routes |
-| [migrations/](migrations/) | D1 database schema |
-| [tests/](tests/) | Unit and browser tests |
-| [public/](public/) | Icons, illustrations and app manifest |
-| [assets/](assets/) | Documentation artwork |
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
 
-## Limits and data handling
-
-Keep passwords separately from packages and try decrypting a package before deleting the original. There is no password recovery. Clearing browser storage can remove the vault and preferences; keep an encrypted backup elsewhere.
-
-Studio packages accept up to 100 files and 48 MB of input on desktop, or 24 MB on mobile. Share links accept encrypted packages up to 500 KB. Quick lock clears application session state and closes the vault, but cannot guarantee browser-memory or clipboard erasure. Downloaded files remain on the device.
-
-This project has not had an independent security audit. Read [SETUP.md](SETUP.md) for protocol details and storage limits.
-
-## Troubleshooting
-
-- Missing dependencies: run `npm ci`.
-- Share links or admin requests fail: check the Pages Functions server, D1 binding and administrator secrets.
-- Offline tools are unavailable: load the production app fully online first. Development mode does not register the service worker.
-- Old assets appear: rebuild and refresh the browser cache.
-
-## Contributing
-
-Create a focused branch, check the affected behavior and explain the change. Keep private data, build outputs and local databases out of commits.
-
-## License
-
-No repository-level license file is included. Contact the repository owner for reuse terms.
-
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE) · [PIMX](https://github.com/MOHAMMADREZAABEDINPOOR) · [Portfolio](https://pimx.pages.dev/)
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
